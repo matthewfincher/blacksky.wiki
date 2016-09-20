@@ -6,6 +6,7 @@ brew install dependency-check
 dependency-check --project "My App Name" --scan "/java/application/lib"
 ```
 
+https://jeremylong.github.io/DependencyCheck/analyzers/python-analyzer.html
 
 
 [Jenkins plugin](https://wiki.jenkins-ci.org/display/JENKINS/Plugin+tutorial) for SecDevOps tool
