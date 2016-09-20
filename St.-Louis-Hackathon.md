@@ -13,4 +13,4 @@ https://jeremylong.github.io/DependencyCheck/analyzers/python-analyzer.html
 
 1. Check box for each security tool you want to run
 
-1. Configure output & data aggregation: Thread, SonarQube
+1. Configure output & data aggregation: ThreadFix, SonarQube
