@@ -1,4 +1,4 @@
-*** [Twistlock](https://www.twistlock.com)
+## [Twistlock](https://www.twistlock.com)
 Purpose-built Container Security for Docker
 
 * https://github.com/twistlock
