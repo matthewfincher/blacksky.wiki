@@ -23,9 +23,9 @@ Enable a more transparent view of the security of container-based infrastructure
 ```
 oscap-docker image-cve <IMAGE_NAME> [--results OVAL.XML [--report REPORT.HTML]]
 ```
-1. Attaches to docker image at <IMAGE_NAME>
+1. Attaches to docker image
 1. Determines OS variant/version
-1. Download [CVE](https://cve.mitre.org/index.html) stream applicable to OS
+1. Downloads [CVE](https://cve.mitre.org/index.html) stream applicable to OS
 1. Runs vulnerability scan
 
 
@@ -58,9 +58,12 @@ Secure and manage open source software in applications and containers.
 * Application Security
 * Container Security
 
-**POC: Bill Claflin <wclaflin@blackducksoftware.com> 781-425-4406 || 617-401-9595**
+**POC:**
 
-1. Demo scheduled for Friday 09/23 at 1500 EST 
+1. **Bill Claflin <wclaflin@blackducksoftware.com> 781-425-4406 || 617-401-9595**
+1. **Lester Sydney <lsydney@blackducksoftware.com>**
+
+*  Demo scheduled for Friday 09/23 at 1500 EST 
 
 ### [Black Duck Hub](https://www.blackducksoftware.com/products/hub)
 $50K annual license + $75K on-premise fee
