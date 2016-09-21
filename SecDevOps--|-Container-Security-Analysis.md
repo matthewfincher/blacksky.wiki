@@ -14,7 +14,7 @@ docker run -it --net host --pid host --cap-add audit_control \
 
 **See _[Understanding Docker Security And Best Practices](https://blog.docker.com/2015/05/understanding-docker-security-and-best-practices/)_**
 
-## [Clair](https://githubcom/coreos/clair)
+## [Clair](https://github.com/coreos/clair)
 Vulnerability Static Analysis for Containers
 
 Enable a more transparent view of the security of container-based infrastructure.
