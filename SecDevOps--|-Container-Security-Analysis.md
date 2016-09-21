@@ -3,9 +3,9 @@ Secure and manage open source software in applications and containers.
 * Application Security
 * Container Security
 
-**POC: Bill**
+**POC: Bill Claflin <wclaflin@blackducksoftware.com>**
 
-### [Hub](https://www.blackducksoftware.com/products/hub)
+### [Black Duck Hub](https://www.blackducksoftware.com/products/hub)
 * Automatically inventory open source in code
 * Map to known vulnerabilities
 * Manage remediation activities
@@ -16,17 +16,12 @@ Open source license management product
 * Provides a summary of what’s in code
 * Jenkins Integration
 
-### Code Center:
-Open source governance product
-* Find and select open source software
-Request and get approval for code use
-Inventory software for reuse and standardization
-Access license, community activity and vulnerability information for any open source component
-
 
 ***
 https://github.com/twistlock
 https://www.twistlock.com
+
+
 
 ***
 https://github.com/coreos/clair
