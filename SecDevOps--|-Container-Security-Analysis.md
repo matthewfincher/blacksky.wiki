@@ -5,6 +5,8 @@ Purpose-built Container Security for Docker
 
 **POC: Brian Lake <brian@twistlock.com>  503-701-7516**
 
+1. Requested development version via phone call and email on 09/21 
+
 
 ## [Black Duck](https://www.blackducksoftware.com/)
 Secure and manage open source software in applications and containers.
@@ -13,7 +15,7 @@ Secure and manage open source software in applications and containers.
 
 **POC: Bill Claflin <wclaflin@blackducksoftware.com> 781-425-4406 || 617-401-9595**
 
-
+1. Demo scheduled for Friday 09/23 at 1500 EST 
 
 ### [Black Duck Hub](https://www.blackducksoftware.com/products/hub)
 $50K annual license + $75K on-premise fee
@@ -28,13 +30,7 @@ Open source license management product
 * Jenkins Integration
 
 
-
-
-
-
 ***
 https://github.com/coreos/clair
 Vulnerability Static Analysis for Containers
 Our goal is to enable a more transparent view of the security of container-based infrastructure.
-
-CoreOS
