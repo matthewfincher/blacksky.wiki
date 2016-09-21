@@ -19,11 +19,15 @@ Vulnerability Static Analysis for Containers
 
 Scan Docker container for vulnerabilities:
 
-1. Docker pull container to 
+1. Docker pull container to local filesystem
 
 1. Fire up Clair & wait for vulnerability data auto-update
 
 1. Use the [local image analysis tool](https://github.com/coreos/clair/tree/master/contrib/analyze-local-images) to analyze the container
+
+1. The filesystem of the container image is inspected and indexed.
+
+1. vulnerability report is output
 
 
 ## [OpenSCAP Container Compliance](https://github.com/OpenSCAP/container-compliance)
