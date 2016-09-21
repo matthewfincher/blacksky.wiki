@@ -9,10 +9,10 @@ Enable a more transparent view of the security of container-based infrastructure
 ```
 oscap-docker image-cve <IMAGE_NAME> [--results OVAL.XML [--report REPORT.HTML]]
 ```
-1. Attach to a docker image, 
-1. determine OS variant/version, 
-1. download CVE stream applicable to OS,
-1. run vulnerability scan
+1. Attaches to docker image at <IMAGE_NAME>, 
+1. Determines OS variant/version, 
+1. Download CVE stream applicable to OS,
+1. Runs vulnerability scan
 
 
 ## [Banyan Collector](https://github.com/banyanops/collector)
