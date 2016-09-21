@@ -17,7 +17,14 @@ docker run -it --net host --pid host --cap-add audit_control \
 ## [Clair](https://github.com/coreos/clair)
 Vulnerability Static Analysis for Containers
 
-Enable a more transparent view of the security of container-based infrastructure.
+Scan Docker container for vulnerabilities:
+
+1. Docker pull container to 
+
+1. Fire up Clair & wait for vulnerability data auto-update
+
+1. Use the [local image analysis tool](https://github.com/coreos/clair/tree/master/contrib/analyze-local-images) to analyze the container
+
 
 ## [OpenSCAP Container Compliance](https://github.com/OpenSCAP/container-compliance)
 ```
