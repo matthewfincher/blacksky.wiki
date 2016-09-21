@@ -5,6 +5,18 @@ Vulnerability Static Analysis for Containers
 
 Enable a more transparent view of the security of container-based infrastructure.
 
+## [Banyan Collector](https://github.com/banyanops/collector)
+A framework to peek inside containers
+
+1. `cd ~/github; git clone https://github.com/banyanops/collector.git`
+1. Install Go.
+1. Run the following on a Docker Host:
+```
+$ go get -u github.com/banyanops/collector/...
+$ cd ~/github/collector; sudo COLLECTOR_DIR=$PWD $GOPATH/bin/collector index.docker.io openwhere/clavin
+```
+
+
 # Commercial Products
 
 ## [Twistlock](https://www.twistlock.com)
