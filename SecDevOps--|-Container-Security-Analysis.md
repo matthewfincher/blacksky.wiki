@@ -9,9 +9,9 @@ Enable a more transparent view of the security of container-based infrastructure
 ```
 oscap-docker image-cve <IMAGE_NAME> [--results OVAL.XML [--report REPORT.HTML]]
 ```
-1. Attaches to docker image at <IMAGE_NAME>, 
-1. Determines OS variant/version, 
-1. Download [CVE](https://cve.mitre.org/index.html) stream applicable to OS,
+1. Attaches to docker image at <IMAGE_NAME>
+1. Determines OS variant/version
+1. Download [CVE](https://cve.mitre.org/index.html) stream applicable to OS
 1. Runs vulnerability scan
 
 
