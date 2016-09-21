@@ -1,10 +1,12 @@
-*** (twistlock)[https://www.twistlock.com]
-https://github.com/twistlock
+*** [Twistlock](https://www.twistlock.com)
+Purpose-built Container Security for Docker
+
+* https://github.com/twistlock
 
 **POC: Brian Lake <brian@twistlock.com>  503-701-7516**
 
 
-# [Black Duck](https://www.blackducksoftware.com/)
+## [Black Duck](https://www.blackducksoftware.com/)
 Secure and manage open source software in applications and containers.
 * Application Security
 * Container Security
