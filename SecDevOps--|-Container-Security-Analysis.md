@@ -13,7 +13,10 @@ Secure and manage open source software in applications and containers.
 
 **POC: Bill Claflin <wclaflin@blackducksoftware.com> 781-425-4406 || 617-401-9595**
 
+
+
 ### [Black Duck Hub](https://www.blackducksoftware.com/products/hub)
+$50K annual license + $75K on-premise fee
 * Automatically inventory open source in code
 * Map to known vulnerabilities
 * Manage remediation activities
