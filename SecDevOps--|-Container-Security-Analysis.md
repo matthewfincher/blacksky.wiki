@@ -1,5 +1,5 @@
 # [Black Duck](https://www.blackducksoftware.com/)
-Organizations worldwide use Black Duck to secure and manage the open source software in their applications and containers.
+Secure and manage open source software in applications and containers.
 * Application Security
 * Container Security
 
