@@ -27,7 +27,7 @@ Scan Docker container for vulnerabilities:
 
 1. The filesystem of the container image is inspected and indexed.
 
-1. vulnerability report is output
+1. Vulnerability report is output
 
 
 ## [OpenSCAP Container Compliance](https://github.com/OpenSCAP/container-compliance)
