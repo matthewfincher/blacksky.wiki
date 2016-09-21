@@ -1,3 +1,12 @@
+# Open Source Tools
+
+## [Clair](https://github.com/coreos/clair)
+Vulnerability Static Analysis for Containers
+
+Enable a more transparent view of the security of container-based infrastructure.
+
+# Commercial Products
+
 ## [Twistlock](https://www.twistlock.com)
 Purpose-built Container Security for Docker
 
@@ -28,9 +37,3 @@ $50K annual license + $75K on-premise fee
 Open source license management product
 * Provides a summary of what’s in code
 * Jenkins Integration
-
-
-***
-https://github.com/coreos/clair
-Vulnerability Static Analysis for Containers
-Our goal is to enable a more transparent view of the security of container-based infrastructure.
