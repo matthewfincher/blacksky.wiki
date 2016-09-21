@@ -1,11 +1,20 @@
-****[Understanding Docker Security And Best Practices](https://blog.docker.com/2015/05/understanding-docker-security-and-best-practices/)
-
 # Open Source Tools
 
 ## [Docker Bench for Security](https://github.com/docker/docker-bench-security)
+An open-source utility to self-assess docker hosts and containers against the [CIS Docker Benchmark](https://benchmarks.cisecurity.org/tools2/docker/CIS_Docker_1.11.0_Benchmark_v1.0.0.pdf)
 
+```
+docker run -it --net host --pid host --cap-add audit_control \
+    -v /var/lib:/var/lib \
+    -v /var/run/docker.sock:/var/run/docker.sock \
+    -v /usr/lib/systemd:/usr/lib/systemd \
+    -v /etc:/etc --label docker_bench_security \
+    docker/docker-bench-security
+```
 
-## [Clair](https://github.com/coreos/clair)
+**See _[Understanding Docker Security And Best Practices](https://blog.docker.com/2015/05/understanding-docker-security-and-best-practices/)_**
+
+## [Clair](https://githubcom/coreos/clair)
 Vulnerability Static Analysis for Containers
 
 Enable a more transparent view of the security of container-based infrastructure.
