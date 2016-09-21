@@ -1,9 +1,15 @@
+*** (twistlock)[https://www.twistlock.com]
+https://github.com/twistlock
+
+**POC: Brian Lake <brian@twistlock.com>  503-701-7516**
+
+
 # [Black Duck](https://www.blackducksoftware.com/)
 Secure and manage open source software in applications and containers.
 * Application Security
 * Container Security
 
-**POC: Bill Claflin <wclaflin@blackducksoftware.com>**
+**POC: Bill Claflin <wclaflin@blackducksoftware.com> 781-425-4406 || 617-401-9595**
 
 ### [Black Duck Hub](https://www.blackducksoftware.com/products/hub)
 * Automatically inventory open source in code
@@ -17,9 +23,7 @@ Open source license management product
 * Jenkins Integration
 
 
-***
-https://github.com/twistlock
-https://www.twistlock.com
+
 
 
 
