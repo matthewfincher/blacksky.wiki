@@ -19,7 +19,7 @@ Secure and manage open source software in applications and containers.
 * Manage remediation activities
 * Monitor and alert when new threats are reported
 
-### [Protex](https://www.blackducksoftware.com/products/protex)
+### [Black Duck Protex](https://www.blackducksoftware.com/products/protex)
 Open source license management product
 * Provides a summary of what’s in code
 * Jenkins Integration
