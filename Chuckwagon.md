@@ -1,3 +1,5 @@
+[[http://www.clipartkid.com/images/659/difficult-coloring-pages-for-adults-az-coloring-pages-FWGEt3-clipart.png]]
+
 ### [CloudFormation and kube-aws tool for installing Kubernetes on AWS](https://coreos.com/blog/kubernetes-on-aws-cloudformation/)
 
 ### [Kubernetes on AWS](https://coreos.com/kubernetes/docs/latest/kubernetes-on-aws.html)
