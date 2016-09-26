@@ -66,8 +66,6 @@ $ sudo docker ps --format "table {{.ID}}\t{{.Status}}\t{{.Names}}"
 
 After Jenkins builds a container image, the Twistlock plugin scans it for vulnerabilities.
 
-The sequence of events is described below:
-
 1. An engineer commits a change for a container under development. The commit triggers a build.
 
 2. Jenkins builds the container image.
@@ -77,6 +75,8 @@ The sequence of events is described below:
 4.  Console returns a list of vulnerabilities to the plugin, which passes them to Jenkins.
 
 5. Twistlock passes or fails the build. The results of the scan are aggregated into a report, and presented in the Jenkins portal.
+
+***
 
 ###[Twistlock Technology Overview](https://twistlock.desk.com/customer/en/portal/topics/900261-technology-overviews/articles)
 
