@@ -82,6 +82,6 @@ After Jenkins builds a container image, the Twistlock plugin scans it for vulner
 
 [[https://github.com/matthewfincher/blacksky/blob/master/images/twistlock-architecture.png]]
  
-###[Installing Twistlock](http://twistlock.desk.com/customer/portal/articles/2386877-install-twistlock)
+***
  
 ###[The Twistlock API](https://twistlock.desk.com/customer/en/portal/topics/876139-twistlock-api/articles)
