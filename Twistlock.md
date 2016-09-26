@@ -87,3 +87,6 @@ After Jenkins builds a container image, the Twistlock plugin scans it for vulner
 ###[The Twistlock API](https://twistlock.desk.com/customer/en/portal/topics/876139-twistlock-api/articles)
 
 1. **[Automate Defender install](https://twistlock.desk.com/customer/en/portal/articles/2212554-automate-defender-install)**
+
+1. **[Twistlock Console API](https://customer.twistlock.com/#/docs)**
+
