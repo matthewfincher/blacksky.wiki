@@ -2,6 +2,10 @@
 
 **Name:** `SecDevOps-Twistlock`
 
+**Instance Type:** `c4.xlarge`
+
+NOTE: _c4.xlarge was selected because Twistlock registry scanning requires 2GB of RAM and 4 CPUs._
+
 ```
 ssh -i "SecDevOps-001.pem" centos@ec2-52-91-171-62.compute-1.amazonaws.com
 ```
@@ -45,7 +49,9 @@ UN: Admin
 
 PW: \<breakfast\>
 
-NOTE: _Twistlock is registered with a developer license_ 
+NOTE: _Twistlock is registered with a developer license_
+
+***
 
 **Host operating system**
 
