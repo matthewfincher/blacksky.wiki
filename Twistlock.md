@@ -60,6 +60,10 @@ $ sudo docker ps --format "table {{.ID}}\t{{.Status}}\t{{.Names}}"
 
 ***
 
+###[Twistlock Jenkins plugin](https://twistlock.desk.com/customer/portal/articles/2325463)
+
+Jenkins plugin provides vulnerability scanning for CI pipeline.
+
 ###[Twistlock Technology Overview](https://twistlock.desk.com/customer/en/portal/topics/900261-technology-overviews/articles)
 
 [[https://github.com/matthewfincher/blacksky/blob/master/images/twistlock-architecture.png]]
