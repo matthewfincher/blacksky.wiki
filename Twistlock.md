@@ -38,7 +38,14 @@ Verify that Twistlock has been properly installed...
 ```
 $ sudo docker ps --format "table {{.ID}}\t{{.Status}}\t{{.Names}}"
 ```
-Open the Twistlock Console at http://52.91.171.62:8081
+
+**Open the Twistlock Console at http://52.91.171.62:8081**
+
+UN: Admin
+
+PW: \<breakfast\>
+
+NOTE: _Twistlock is registered with a developer license_ 
 
 **Host operating system**
 
