@@ -1,9 +1,43 @@
+### AWS EC2 Instance
+
+**Name:** `SecDevOps-Twistlock`
+
 ```
 ssh -i "SecDevOps-001.pem" centos@ec2-52-91-171-62.compute-1.amazonaws.com
 ```
+**Install Twistlock Console and Defender**
+```
+$ sudo yum update
 
-###[Twistlock System Requirements](https://twistlock.desk.com/customer/portal/articles/2307259-system-requirements)
+# Docker
+$sudo tee /etc/yum.repos.d/docker.repo <<-'EOF'
+[dockerrepo]
+name=Docker Repository
+baseurl=https://yum.dockerproject.org/repo/main/centos/7/
+enabled=1
+gpgcheck=1
+gpgkey=https://yum.dockerproject.org/gpg
+EOF
 
+$ sudo yum install docker-engine -y
+$ sudo service docker start
+$ docker run hello-world
+
+# twistlock
+$ yum install wget -y
+$ wget https://cdn.twistlock.com/cc6aaa98/twistlock-1-5-48.tar.gz
+$ chmod +x twistlock.sh
+$ sudo ./twistlock.sh -s onebox
+```
+Where:
+```
+-s: Agree to EULA.
+onebox: Install all Twistlock components onto a single server.
+```
+Verify that Twistlock has been properly installed, and that it is running on your host:
+```
+$ sudo docker ps --format "table {{.ID}}\t{{.Status}}\t{{.Names}}"
+```
 **Host operating system**
 
 Twistlock is supported on the following host operating systems:
