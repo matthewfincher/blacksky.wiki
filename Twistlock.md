@@ -60,18 +60,9 @@ $ sudo docker ps --format "table {{.ID}}\t{{.Status}}\t{{.Names}}"
 
 ***
 
-**Host operating system**
-
-Twistlock is supported on the following host operating systems:
-
-* Red Hat Enterprise Linux 7 Atomic Host
-* CentOS 7 (1503)
-* CoreOS 766.4.0
-* Debian 8 (Jessie)
-* Red Hat Enterprise Linux 7
-* Ubuntu Server 14.04.3 LTS
-
 ###[Twistlock Technology Overview](https://twistlock.desk.com/customer/en/portal/topics/900261-technology-overviews/articles)
+
+[[https://github.com/matthewfincher/blacksky/blob/master/images/twistlock-architecture.png]]
  
 ###[Installing Twistlock](http://twistlock.desk.com/customer/portal/articles/2386877-install-twistlock)
  
