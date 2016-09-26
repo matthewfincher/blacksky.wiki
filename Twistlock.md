@@ -1,4 +1,6 @@
-
+```
+ssh -i "SecDevOps-001.pem" centos@ec2-52-91-171-62.compute-1.amazonaws.com
+```
 
 ###[Twistlock System Requirements](https://twistlock.desk.com/customer/portal/articles/2307259-system-requirements)
 
