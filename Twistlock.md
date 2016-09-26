@@ -2,14 +2,27 @@
 
 **Name:** `SecDevOps-Twistlock`
 
+**OS:** `CentOS 7`
+
 **Instance Type:** `c4.xlarge`
 
-NOTE: _c4.xlarge was selected because Twistlock registry scanning requires 2GB of RAM and 4 CPUs._
+_NOTE: c4.xlarge was selected because Twistlock registry scanning requires 2GB of RAM and 4 CPUs._
 
 ```
 ssh -i "SecDevOps-001.pem" centos@ec2-52-91-171-62.compute-1.amazonaws.com
 ```
-**Install Twistlock Console and Defender**
+
+**Twistlock Console:** http://52.91.171.62:8081
+
+**UN:** Admin
+
+**PW:** \<breakfast\>
+
+_NOTE: Twistlock is registered with a developer license_
+
+***
+
+**[Install Twistlock Console and Defender](https://twistlock.desk.com/customer/en/portal/articles/2386877-install-twistlock)**
 ```
 $ sudo yum update
 
@@ -42,14 +55,6 @@ Verify that Twistlock has been properly installed...
 ```
 $ sudo docker ps --format "table {{.ID}}\t{{.Status}}\t{{.Names}}"
 ```
-
-**Open the Twistlock Console at http://52.91.171.62:8081**
-
-UN: Admin
-
-PW: \<breakfast\>
-
-NOTE: _Twistlock is registered with a developer license_
 
 ***
 
