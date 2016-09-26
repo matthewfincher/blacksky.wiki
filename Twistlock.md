@@ -34,10 +34,12 @@ Where:
 -s: Agree to EULA.
 onebox: Install all Twistlock components onto a single server.
 ```
-Verify that Twistlock has been properly installed, and that it is running on your host:
+Verify that Twistlock has been properly installed...
 ```
 $ sudo docker ps --format "table {{.ID}}\t{{.Status}}\t{{.Names}}"
 ```
+Open the Twistlock Console at http://52.91.171.62:8081
+
 **Host operating system**
 
 Twistlock is supported on the following host operating systems:
