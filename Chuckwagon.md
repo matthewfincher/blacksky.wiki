@@ -14,3 +14,36 @@ Use the kube-aws CLI tool to automate cluster deployment to AWS and deploy a ful
 
 See...
 [CoreOS Kubernetes CF Script](https://coreos-kubernetes.s3.amazonaws.com/latest/template.json)
+
+
+## [compose2kube](https://github.com/kelseyhightower/compose2kube)
+Convert docker-compose service files to Kubernetes objects.
+
+**Docker Compose file**
+```
+web:
+  image: nginx
+  ports:
+    - "80"
+database:
+  image: postgres
+  ports:
+    - "5432"
+cache:
+  image: memcached
+  ports:
+    - "11211"
+```
+
+**Convert to kubernetes objects...**
+```
+compose2kube -compose-file docker-compose.yml -output-dir output
+```
+
+**Generated YAML files**
+```
+output/cache-rc.yaml
+output/database-rc.yaml
+output/web-rc.yaml
+```
+
