@@ -17,7 +17,7 @@ See...
 
 
 ## [compose2kube](https://github.com/kelseyhightower/compose2kube)
-Convert docker-compose service files to Kubernetes objects.
+Convert docker-compose files to Kubernetes objects.
 
 **Docker Compose file**
 ```
