@@ -8,3 +8,8 @@ To remove Nessus from Mac OS X, delete the following directories (including subd
 /Library/PreferencePanes/Nessus Preferences.prefPane
 /Applications/Nessus
 ```
+
+#### Get License Key
+```
+https://www.tenable.com/products/nessus-home
+```
