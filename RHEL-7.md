@@ -72,6 +72,8 @@ sudo reboot
 docker run hello-world
 
 docker rmi $(docker images -q)
+
+docker rm $(docker ps -a -q)
 ```
 
 ## Install Landscapes v2
