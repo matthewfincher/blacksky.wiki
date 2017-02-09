@@ -74,6 +74,7 @@ docker run hello-world
 docker rmi $(docker images -q)
 ```
 
-## Install Landscapes v2.0.0
+## Install Landscapes v2
 
 ###  1. Install Docker
+###  1. Install MongoDB
