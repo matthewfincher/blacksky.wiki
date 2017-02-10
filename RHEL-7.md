@@ -139,8 +139,11 @@ MONGO_SEED=true PUBLIC_IP=52.87.161.236 npm run prod
 ```
 
 ### systemctl
+
+
 ```
-[root@y500-fedora ~]# cat /usr/lib/systemd/system/landscapes.service 
+sudo vim /usr/lib/systemd/system/landscapes.service
+
 [Unit]
 Description=landscapes
 
