@@ -1,5 +1,3 @@
-# RHEL 7
-
 _[How To: SELinux](https://wiki.centos.org/HowTos/SELinux)_
 
 ## Install firewalld
