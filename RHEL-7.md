@@ -2,7 +2,7 @@
 
 ## Install Node.js
 
-### _https://nodejs.org/en/download/package-manager/#enterprise-linux-and-fedora_
+### _[Install Node.js on Enterprise Linux and Fedora](https://nodejs.org/en/download/package-manager/#enterprise-linux-and-fedora)_
 ```
 sudo su
 
