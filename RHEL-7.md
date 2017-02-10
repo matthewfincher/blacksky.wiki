@@ -137,3 +137,24 @@ PUBLIC_IP=52.87.161.236 npm run build
 
 MONGO_SEED=true PUBLIC_IP=52.87.161.236 npm run prod
 ```
+
+### systemctl
+```
+[root@y500-fedora ~]# cat /usr/lib/systemd/system/landscapes.service 
+[Unit]
+Description=landscapes
+
+[Service]
+ExecStart=/bin/bash -c "while true; do MONGO_SEED=true PUBLIC_IP=52.87.161.236 npm run prod"
+
+[Install]
+WantedBy=graphical.target
+```
+then
+```
+systemctl enable landscapes
+
+systemctl start landscapes
+
+systemctl status landscapes
+```
