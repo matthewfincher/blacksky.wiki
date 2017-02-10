@@ -1,5 +1,7 @@
 _[How To: SELinux](https://wiki.centos.org/HowTos/SELinux)_
 
+_[How To: Systemd](https://www.certdepot.net/rhel7-get-started-systemd/)_
+
 ## Install firewalld
 
 [How to Configure ‘FirewallD’ in RHEL](http://www.tecmint.com/configure-firewalld-in-centos-7/)
