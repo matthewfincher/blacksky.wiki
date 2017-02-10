@@ -77,6 +77,10 @@ docker rm $(docker ps -a -q)
 ```
 
 ## Install Landscapes v2
-
-###  1. Install Docker
-###  1. Install MongoDB
+```
+git clone -b v2 https://github.com/OpenWhere/landscapes.io.git
+cd landscapes.io
+npm install
+PUBLIC_IP=52.87.161.236 npm run build
+MONGO_SEED=true PUBLIC_IP=52.87.161.236 npm run prod
+```
