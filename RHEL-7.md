@@ -1,5 +1,37 @@
 # RHEL 7
 
+_[How To: SELinux](https://wiki.centos.org/HowTos/SELinux)_
+
+## Install firewalld
+
+[How to Configure ‘FirewallD’ in RHEL](http://www.tecmint.com/configure-firewalld-in-centos-7/)
+```
+hostnamectl
+#   Operating System: Red Hat Enterprise Linux Server 7.3 (Maipo)
+
+ip addr show | grep inet
+# inet 172.31.60.228/20 brd 172.31.63.255 scope global dynamic eth0
+
+sudo yum install firewalld -y
+
+systemctl status iptables
+# Unit iptables.service could not be found.
+
+sudo service firewalld start
+
+firewall-cmd --zone=public --add-port=8080/tcp
+
+sudo firewall-cmd --zone=public --add-port=27017/tcp --permanent
+
+sudo firewall-cmd --zone=public --add-port=3000/tcp --permanent
+
+sudo firewall-cmd --zone=public --add-port=8080/tcp --permanent
+
+sudo firewall-cmd --reload
+
+sudo firewall-cmd --list-all
+```
+
 ## Install Node.js
 
 ### _[Install Node.js on Enterprise Linux and Fedora](https://nodejs.org/en/download/package-manager/#enterprise-linux-and-fedora)_
