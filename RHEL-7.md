@@ -1,5 +1,24 @@
 # RHEL 7
 
+## Install Node.js
+
+### _https://nodejs.org/en/download/package-manager/#enterprise-linux-and-fedora_
+```
+sudo su
+
+curl --silent --location https://rpm.nodesource.com/setup_6.x | bash -
+
+yum -y install nodejs
+
+yum groupinstall 'Development Tools' -y
+
+yum install vim -y
+
+exit
+
+node -v && npm -v
+```
+
 ## Install MongoDB
 
 ### _[Install MongoDB Community Edition on Red Hat Enterprise](https://docs.mongodb.com/manual/tutorial/install-mongodb-on-red-hat/)_
@@ -79,8 +98,12 @@ docker rm $(docker ps -a -q)
 ## Install Landscapes v2
 ```
 git clone -b v2 https://github.com/OpenWhere/landscapes.io.git
+
 cd landscapes.io
+
 npm install
+
 PUBLIC_IP=52.87.161.236 npm run build
+
 MONGO_SEED=true PUBLIC_IP=52.87.161.236 npm run prod
 ```
