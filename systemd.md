@@ -32,7 +32,7 @@ sudo systemctl start landscapes.service
 sudo systemctl status landscapes.service
 ```
 
-(Use journalctl to View and Manipulate systemd Logs)[https://www.digitalocean.com/community/tutorials/how-to-use-journalctl-to-view-and-manipulate-systemd-logs]
+[Use journalctl to View and Manipulate systemd Logs](https://www.digitalocean.com/community/tutorials/how-to-use-journalctl-to-view-and-manipulate-systemd-logs)
 
 
 view logs...
