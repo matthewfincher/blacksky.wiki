@@ -10,6 +10,8 @@
 
 ## Advanced Analytics Platforms
 
+[Critical Capabilities for Advanced Analytics Platforms](https://www.gartner.com/doc/3225821)
+
 [Reviews for Advanced Analytics Platforms](https://www.gartner.com/reviews/market/advanced-analytics-platforms?refval=mq_reprint&campaign=mq_reprint&content=Advanced_Analytics)
 
 [Magic Quadrant for Advanced Analytics Platforms](https://www.gartner.com/doc/reprints?ct=160210&id=1-2YEIILW)
