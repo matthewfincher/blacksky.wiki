@@ -147,13 +147,18 @@ MONGO_SEED=true PUBLIC_IP=52.87.161.236 npm run prod
 sudo vim /usr/lib/systemd/system/landscapes.service
 
 [Unit]
-Description=landscapes
+Description=Landscapes.io v2.0.0
+After=mongod.service
 
 [Service]
-ExecStart=/bin/bash -c "while true; do MONGO_SEED=true PUBLIC_IP=52.87.161.236 npm run prod"
+ExecStart=/home/ec2-user/landscapes.io/node_modules/nodemon/bin/nodemon.js /home/ec2-user/landscapes.io/server/init.js --exec babel-node
+WorkingDirectory=/home/ec2-user/landscapes.io
+Restart=always
+RestartSec=10
+Environment=NODE_ENV=production PROTOCOL=https PUBLIC_IP=landscapes.blacksky.io
 
 [Install]
-WantedBy=graphical.target
+WantedBy=multi-user.target
 ```
 then
 ```
