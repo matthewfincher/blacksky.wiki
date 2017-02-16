@@ -163,8 +163,6 @@ WantedBy=multi-user.target
 then
 ```
 systemctl enable landscapes
-
 systemctl start landscapes
-
 systemctl status landscapes
 ```
