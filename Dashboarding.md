@@ -5,7 +5,24 @@
 
 ## Business Intelligence and Analytics
 
-The business intelligence (BI) market has reached an inflection point. Organizations want agile workflow and self-service analytics. [Gartner's 2016 Magic Quadrant for Business Intelligence and Analytics Platforms](https://www.gartner.com/doc/reprints?ct=160204&id=1-2XXET8P) stated the report represents a fundamental change in how it evaluates vendors.
+The business intelligence (BI) market has reached an inflection point. Organizations want agile workflow and self-service analytics. [Gartner's 2016 Magic Quadrant for Business Intelligence and Analytics Platforms](https://www.gartner.com/doc/reprints?ct=160204&id=1-2XXET8P) stated the report represents a fundamental change in how it evaluates vendors. 
+
+Gartner redefines what BI and analytics platforms should look like in an era defined by the business need for fast-moving intelligence that is unconstrained by central services bottlenecks. In this scenario, BI and analytics tools become an underpinning to the entire infrastructure and all its tools, easily accessed by users who need the intelligence, rather than a discrete tool provisioned and allocated by central IT.
+
+"easy-to-use tools that support a full range of analytic workflow capabilities and do not require significant involvement from IT to predefine data models up front as a prerequisite to analysis"
+
+Gartner said that this change aligns with the idea of bimodal IT, where Mode 1 represents traditional IT delivery and Mode 2 represents the type of agile delivery usually enjoyed by digital native companies.
+
+
+BI In 2018
+Gartner based this year's report on three strategic planning assumptions expected by 2018:
+
+1. Most business users will have access to self-service tools to prepare data for analysis.
+1. Most standalone self-service data preparation offerings will either have expanded into end-to-end analytic platforms or have been integrated as features into existing analytics platforms.
+1. Smart, governed, Hadoop-based, search-based, and visual-based data discovery will converge in a single form of next-generation data discovery that will include self-service data preparation and natural-language generation.
+Gartner recommended that IT organizations take a measured approach to evolving their BI and analytics strategies. Many existing enterprise reporting systems are "integral to day-to-day business processes, and these processes would be exposed to unnecessary risk if disrupted by an attempt to recreate them in a modern platform."
+
+However, "organizations should initiate new BI and analytics projects using a modern platform that supports a Mode 2 delivery model, in order to take advantage of market innovation and to foster collaboration between IT and the business through an agile and iterative approach to solution development."
 
 [Gartner 2016 - Critical Capabilities for Business Intelligence and Analytics Platforms](https://www.gartner.com/doc/reprints?id=1-327OWY4&ct=160331)
 
