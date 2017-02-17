@@ -1,5 +1,5 @@
 ## Butler Analytics
-## [Fat Free Guides](http://www.butleranalytics.com/fat-free-guides/)
+[Fat Free Guides](http://www.butleranalytics.com/fat-free-guides/)
 
 [2015 - Integrated Enterprise Analytics](http://www.butleranalytics.com/wp-content/uploads/IEA.pdf)
 
