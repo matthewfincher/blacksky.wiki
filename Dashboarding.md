@@ -5,6 +5,7 @@
 
 [Business Intelligence Cheat Sheet 2017](http://www.butleranalytics.com/business-intelligence-cheat-sheet-2017/)
 
+[2015 - Qlik Sense and Tableau Positioning](http://www.butleranalytics.com/wp-content/uploads/PQT.pdf)
 
 ## Gartner
 
