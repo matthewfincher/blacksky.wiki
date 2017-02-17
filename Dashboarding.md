@@ -1,5 +1,12 @@
+## Butler Analytics
+## [Fat Free Guides](http://www.butleranalytics.com/fat-free-guides/)
+
+[2015 - Integrated Enterprise Analytics](http://www.butleranalytics.com/wp-content/uploads/IEA.pdf)
+
+[Business Intelligence Cheat Sheet 2017](http://www.butleranalytics.com/business-intelligence-cheat-sheet-2017/)
 
 
+## Gartner
 
 [Gartner 2016 - Market Guide for Enterprise-Reporting-Based Platforms](https://www.gartner.com/doc/reprints?id=1-2Z7B7J3&ct=160222&st=sb)
 
