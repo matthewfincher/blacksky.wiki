@@ -19,7 +19,7 @@ systemctl status iptables
 
 sudo service firewalld start
 
-firewall-cmd --zone=public --add-port=8080/tcp
+sudo firewall-cmd --zone=public --add-port=8080/tcp
 
 sudo firewall-cmd --zone=public --add-port=27017/tcp --permanent
 
