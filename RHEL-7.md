@@ -78,8 +78,10 @@ sudo semanage port -l | grep mongo
 sudo service mongod start
 
 sudo systemctl list-unit-files | grep mongo
+# mongod.service                              enabled
 
 sudo chkconfig mongod on
+# Note: Forwarding request to 'systemctl enable mongod.service'.
 ```
 
 ## Install Docker
