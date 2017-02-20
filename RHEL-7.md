@@ -26,6 +26,10 @@ sudo firewall-cmd --zone=public --add-port=8080/tcp --permanent
 sudo firewall-cmd --reload
 
 sudo firewall-cmd --list-all
+# public
+#   ...
+#   ports: 27017/tcp 8080/tcp
+#   ...
 ```
 
 ## Install Node.js
