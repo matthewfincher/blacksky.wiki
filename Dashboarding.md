@@ -1,23 +1,23 @@
-### Executives (High Level)
+### Executives (High Level) Data visualization
 
 Executives want access to user-driven, visual, interactive dashboards with data from a broad range of sources that speed time to insight.
 
 Over the next ten years, data complexity and volume will continue to grow as modern organizations add new ways to store and consume data. What’s required is a drag-and-drop agile solution that can talk or connect to any source of data quickly, regardless of what that source is or where it exists; whether it’s a new database, a new data model, or a cloud API.
 
-### Software Developers (Low Level)
 
-Because they write code, Software Developers are primarily focused on using charts to power embedded reporting and dashboarding. Data visualization is a secondary concern.
+### Software Developers (Low Level) Cloud9Charts, Kibana
 
-Data visualization implies a tool set that allows a non-coder to build data visualizations from building blocks, as apposed to wiring up hard-coded charts. 
+Data visualization implies a tool set that allows a non-coder to build data visualizations from building blocks, as apposed to wiring up hard-coded charts. Because they write code, Software Developers are primarily focused on using charts to power embedded reporting and dashboards. Data visualization is a secondary concern.  
 
-However, a subset of Software Developers are focused on solving the really hard part of the data visualization problem: the analytics problem. These Developers want to do analytics on any type of data in its native environment, without relocation or transformation.
+However, a subset of Software Developers are focused on solving the really hard part of data visualization: the analytics problem. These Developers want to do analytics on any type of data in its native environment, without relocation or transformation.
 
 
-### Data Power Users (Mid Level)
+### Data Power Users (Mid Level) Apache Zepplin
 
-Data Power Users, like data scientists and data analysts, need tools to help them explore data, sculpt it; better discover and understand it. Visualization for Data Power Users is often just a means to end.
+Data Power Users, like data scientists and data analysts, need tools to help them explore data; sculpt it; better discover and understand it. Visualization for Data Power Users is often just a means to end.
 
-For Developers, charts are great. Charts make dashboards and reporting possible — particularly embedded reporting; a popular use case. But for Data Power Users, it’s all about tinkering with data and building data analytic workflows; they are very focused on understanding and wrangling the data until it’s suitable for use downstream. This sort of ad hoc and exploratory use case is becoming more common, and we need to devote time and resources to make sure we get the right tools for Data Power Users.
+For Developers, charts are great. Charts make dashboards and reporting possible. But for Data Power Users, it’s all about tinkering with data and building data analytic workflows; they are very focused on understanding and wrangling the data until it’s suitable for use downstream. This sort of ad hoc and exploratory use case is becoming more common, and we need to devote time and resources to make sure we get the right tools for Data Power Users.
+
 
 ## Butler Analytics
 [Fat Free Guides](http://www.butleranalytics.com/fat-free-guides/)
