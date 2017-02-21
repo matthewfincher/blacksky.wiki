@@ -1,3 +1,22 @@
+### Executives
+
+Executives want
+
+### Software Developers
+
+Because they write code, Software Developers are primarily focused on using charts to power embedded reporting and dashboarding. Data visualization is a secondary concern.
+
+Data visualization implies a tool set that allows a non-coder to build data visualizations from building blocks, as apposed to wiring up hard-coded charts. 
+
+However, a subset of Software Developers are focused on solving the really hard part of the data visualization problem: the analytics problem. These Developers want to do analytics on any type of data in its native environment, without relocation or transformation.
+
+
+### Data Power Users
+
+Data Power Users, like data scientists and data analysts, need tools to help them explore data, sculpt it; better discover and understand it. Visualization for Data Power Users is often just a means to end.
+
+For Developers, charts are great. Charts make dashboards and reporting possible — particularly embedded reporting; a popular use case. But for Data Power Users, it’s all about tinkering with data and building data analytic workflows; they are very focused on understanding and wrangling the data until it’s suitable for use downstream. This sort of ad hoc and exploratory use case is becoming more common, and we need to devote time and resources to make sure we get the right tools for Data Power Users.
+
 ## Butler Analytics
 [Fat Free Guides](http://www.butleranalytics.com/fat-free-guides/)
 
