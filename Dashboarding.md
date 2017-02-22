@@ -34,6 +34,12 @@ For Developers, charts are great. Charts make dashboards and reporting possible.
 
 ## Business Intelligence and Analytics
 
+[Gartner 2016 - Critical Capabilities for Business Intelligence and Analytics Platforms](https://www.gartner.com/doc/reprints?id=1-327OWY4&ct=160331)
+
+[Gartner 2016 - Magic Quadrant for Business Intelligence and Analytics Platforms](https://www.gartner.com/doc/reprints?ct=160204&id=1-2XXET8P)
+
+[Gartner 2016 - Reviews for BI and Analytics Platforms](https://www.gartner.com/reviews/market/business-intelligence-analytics-platforms?refval=mq_reprint&campaign=mq_reprint&content=BI_Analytics)
+
 The business intelligence (BI) market has reached an inflection point. Organizations want agile workflow and self-service analytics. [Gartner's 2016 Magic Quadrant for Business Intelligence and Analytics Platforms](https://www.gartner.com/doc/reprints?ct=160204&id=1-2XXET8P) stated the report represents a fundamental change in how it evaluates vendors. 
 
 Gartner redefines what BI and analytics platforms should look like in an era defined by the business need for fast-moving intelligence that is unconstrained by central services bottlenecks. In this scenario, BI and analytics tools become an underpinning to the entire infrastructure and all its tools, easily accessed by users who need the intelligence, rather than a discrete tool provisioned and allocated by central IT.
@@ -53,11 +59,6 @@ Gartner recommended that IT organizations take a measured approach to evolving t
 
 However, "organizations should initiate new BI and analytics projects using a modern platform that supports a Mode 2 delivery model, in order to take advantage of market innovation and to foster collaboration between IT and the business through an agile and iterative approach to solution development."
 
-[Gartner 2016 - Critical Capabilities for Business Intelligence and Analytics Platforms](https://www.gartner.com/doc/reprints?id=1-327OWY4&ct=160331)
-
-[Gartner 2016 - Magic Quadrant for Business Intelligence and Analytics Platforms](https://www.gartner.com/doc/reprints?ct=160204&id=1-2XXET8P)
-
-[Gartner 2016 - Reviews for BI and Analytics Platforms](https://www.gartner.com/reviews/market/business-intelligence-analytics-platforms?refval=mq_reprint&campaign=mq_reprint&content=BI_Analytics)
 
 ## Advanced Analytics Platforms
 
