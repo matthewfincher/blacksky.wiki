@@ -164,7 +164,7 @@ WantedBy=multi-user.target
 ```
 then
 ```
-systemctl enable landscapes
-systemctl start landscapes
-systemctl status landscapes
+sudo systemctl enable landscapes
+sudo systemctl start landscapes
+sudo systemctl status landscapes
 ```
