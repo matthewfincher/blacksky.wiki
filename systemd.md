@@ -16,10 +16,10 @@ After=mongod.service
 
 [Service]
 ExecStart=/home/ec2-user/landscapes.io/node_modules/nodemon/bin/nodemon.js /home/ec2-user/landscapes.io/server/init.js --exec babel-node
-WorkingDirectory= /home/ec2-user/landscapes.io
+WorkingDirectory=/home/ec2-user/landscapes.io
 Restart=always
 RestartSec=10
-Environment=NODE_ENV=production PROTOCOL=https PUBLIC_IP=landscapes.blacksky.io
+Environment=NODE_ENV=production PROTOCOL=https PUBLIC_IP=landscapes.blacksky.io PORT=443
 
 [Install]
 WantedBy=multi-user.target
